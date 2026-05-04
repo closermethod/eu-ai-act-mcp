@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-ai-act-mcp",
+  "title": "EU AI Act Compliance MCP — for AI Vendors + AI Procurement Agents",
+  "description": "MCP server for AI vendors selling into EU enterprises and AI procurement agents evaluating vendors. Risk-tier classification (prohibited / high-risk / limited / minimal), provider vs deployer obligations, GPAI systemic-risk rules, transparency disclosures, AI literacy requirements, enforcement timeline. Built ahead of August 2 2026 main enforcement date. Disclaimer: structured framework — not legal advice.",
+  "version": "1.0.0",
+  "buildTag": "latest",
+  "dockerfile": "./Dockerfile",
+  "dockerContextDir": ".",
+  "storages": { "dataset": { "actorInputSchemaId": "INPUT_SCHEMA" } },
+  "input": "./input_schema.json",
+  "categories": ["AI", "AGENTS", "MCP_SERVERS", "BUSINESS", "AUTOMATION"],
+  "seoTitle": "EU AI Act Compliance MCP for AI Agents | Risk Classification + Obligations",
+  "seoDescription": "MCP server for AI vendors and procurement agents: EU AI Act risk classification, provider/deployer obligations, GPAI rules, transparency disclosures. Pre-Aug 2026 enforcement.",
+  "isDeprecated": false,
+  "isAnonymouslyRunnable": true,
+  "isPublic": true
+}
