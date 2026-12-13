@@ -30,7 +30,7 @@ const MCP_META = {
   regulation: "Regulation (EU) 2024/1689 — Artificial Intelligence Act",
   main_enforcement_date: "2026-08-02",
   author: "Elisabeth Hitz",
-  homepage: "https://elisabethhitz-mcp.netlify.app",
+  homepage: "https://mcp.elisabethhitz.com",
   github: "https://github.com/closermethod/eu-ai-act-mcp",
   jurisdiction_caveat: "Outputs are structured frameworks based on the publicly-available EU AI Act text. Not legal advice. Consult an EU regulatory attorney for specific compliance audits. Verify current Commission guidance + delegated acts.",
 } as const;
